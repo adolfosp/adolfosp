@@ -1,5 +1,4 @@
-
-![capa-linkedin](https://github.com/user-attachments/assets/22dd8d41-45dc-4658-a491-763f5872ba63)
+<img width="2853" height="588" alt="capa-linkedin" src="https://github.com/user-attachments/assets/705d32cb-25b4-48ac-9f8a-49deae0f2bc3" />
 
 ## Hi there 👋
 
