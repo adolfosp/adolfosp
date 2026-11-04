@@ -131,12 +131,3 @@ That's why I constantly study other areas: **Mobile, DevOps, Security, Front-end
 - [Entendendo o conceito de Sockets e Portas em redes](https://blog.asp.dev.br/entendendo-o-conceito-de-socket-e-porta-em-redes/)
 
 </details>
-
----
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=adolfosp&show_icons=true&hide_border=true&theme=transparent)
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adolfosp&layout=compact&hide_border=true&theme=transparent)
-
-</div>
