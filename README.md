@@ -1,59 +1,142 @@
-<img width="2853" height="588" alt="capa-linkedin" src="https://github.com/user-attachments/assets/705d32cb-25b4-48ac-9f8a-49deae0f2bc3" />
+<div align="center">
 
-## Hi there 👋
+<img width="100%" alt="capa-linkedin" src="https://github.com/user-attachments/assets/705d32cb-25b4-48ac-9f8a-49deae0f2bc3" />
 
-My name is Adolfo Poiatti. I'm a .NET Developer at Precisão Sistemas. I'm working with .NET, NestJS, Docker and other technologies. I like learning front-end technologies, but my real passion is back-end, where the magic happens.
+# Adolfo Poiatti
+### Senior Software Developer · .NET/C# · MongoDB Associate Developer
 
-Visit my [web site](https://portfolio.asp.dev.br)
+[![Portfolio](https://img.shields.io/badge/Portfolio-asp.dev.br-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.asp.dev.br)
+[![Blog](https://img.shields.io/badge/Blog-blog.asp.dev.br-FF5722?style=for-the-badge&logo=ghost&logoColor=white)](https://blog.asp.dev.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adolfosp/)
+[![Behance](https://img.shields.io/badge/Behance-0059F7?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/adolfopoiatti)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adolfo.poiatti@gmail.com)
 
-## Main Stack
-![Angular]( https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-[![C# Badge](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)]()
-[![.NET Badge](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)]()
-[![Docker](https://img.shields.io/badge/docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)]()
+</div>
 
-## Secondary Stack
-![NestJS](https://img.shields.io/badge/NestJS-%23000000.svg?style=for-the-badge&logo=nestjs&logoColor=red)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-[![Flutter Badge](https://img.shields.io/badge/Flutter-243D8F?style=for-the-badge&logo=flutter&logoColor=white)]()
+---
 
-## Cloud
-![Azure Devops](https://img.shields.io/badge/Azure%20Devops-79C6FF?style=for-the-badge&logo=AzureDevops&logoColor=white)
-![Digital Ocean](https://img.shields.io/badge/digital%20ocean-d9d9d9?style=for-the-badge&logo=DigitalOcean&logoColor=black)
-![Prometheus](https://img.shields.io/badge/prometheus-%231D1A27.svg?style=for-the-badge&logo=prometheus&logoColor=white)
+## 👋 About me
 
-## Database
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-00ED64.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+I'm a senior software developer with more than **5 years of experience**, focused on **.NET** and on building **APIs** and back-end systems.
 
-## Where to find me ? 🔍
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adolfo-poiatti-591b79150/)
-[![Behance Badge](https://img.shields.io/badge/Behance-0059F7?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/adolfopoiatti)
-[![adolfo.poiatti@gmail.com](https://img.shields.io/badge/Gmail-0059F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adolfo.poiatti@gmail.com)
+Before coding, I try to understand the problem, the business context, and whether there is a way to solve it other than writing code. For me, software development is about delivering value, making good technical decisions, and building solutions that make sense for the product and the people involved.
 
- # Blog posts 📝
- [![My Blog]( https://img.shields.io/badge/My-Blog-FFF?style=for-the-badge&logo=Blog&logoColor=white)](https://blog.asp.dev.br/)
-- [Padrões de Resiliência em C#: Explorando Polly, Circuit Breaker e Idempotência](https://blog.asp.dev.br/padroes-de-resiliencia-em-c-explorando-polly-circuit-breaker-e-idempotencia/)
+That's why I constantly study other areas: **Mobile, DevOps, Security, Front-end and Back-end**. This broader repertoire helps me question solutions before implementing them and use data to support technical decisions.
+
+---
+
+## 🎓 Education
+
+- 🎓 **PUC Minas** — Postgraduate Degree in Information Technology *(2021 – 2022)*
+- 🎓 **FATEC Jales** — Bachelor's Degree in Information Technology *(2017 – 2020)*
+
+---
+
+## 🏅 Certifications
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/MongoDB-Associate%20Developer-00ED64?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Associate Developer"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/AI-Solutions%20Architecture-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" alt="Solutions Architecture with Artificial Intelligence"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://img.shields.io/badge/TypeScript-Training-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Training"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech stack
+
+**Main**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+
+**Secondary**
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Databases**
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-00ED64?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
+![CouchDB](https://img.shields.io/badge/CouchDB-E42528?style=for-the-badge&logo=apachecouchdb&logoColor=white)
+
+**Cloud & DevOps**
+
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+---
+
+## 🚧 Projects
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://chromewebstore.google.com/detail/easy-link/gjlpeedapddbjehklgpcnaimipcmmlhd"><img src="assets/easylink.png" width="96" alt="Easy Link"/><br/><b>Easy Link</b></a><br/><sub>Chrome extension · Chrome Web Store</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://play.google.com/store/apps/details?id=com.agendafacil.app&hl=pt_BR"><img src="assets/agendafacil.png" width="96" alt="Agenda Fácil"/><br/><b>Agenda Fácil</b></a><br/><sub>Salon scheduling app · Google Play</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://vstheme.com.br/"><img src="assets/vstheme.png" width="96" alt="Workbench Color Studio"/><br/><b>Workbench Color Studio</b></a><br/><sub>VS Code color theme generator</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/adolfosp/Front-History-Course"><img src="https://github.com/user-attachments/assets/99958a8a-1db3-442a-82eb-c4e529b360f1" alt="History-Course"/></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://docs-code.netlify.app/"><img src="https://github.com/user-attachments/assets/df2fab28-d819-4aba-b3d9-d4624349306a" alt="Code Docs"/></a>
+    </td>
+  </tr>
+</table>
+
+> 🔓 **History-Course** is the only open-source project in this list.
+
+---
+
+## 📝 Latest blog posts
+
+- [Padrões de Resiliência em C#: Polly, Circuit Breaker e Idempotência](https://blog.asp.dev.br/padroes-de-resiliencia-em-c-explorando-polly-circuit-breaker-e-idempotencia/)
 - [ReDoS em Ação: Um Estudo Prático com C#](https://blog.asp.dev.br/redos-em-acao-um-estudo-pratico-com-c/)
-- [Automatizando lançamentos com GitHub Actions: Integração do Semantic Release e geração de Changelog](https://blog.asp.dev.br/automatizando-lancamentos-com-github-actions-integracao-do-semantic-release-e-geracao-de-changelog/)
+- [Automatizando lançamentos com GitHub Actions: Semantic Release e Changelog](https://blog.asp.dev.br/automatizando-lancamentos-com-github-actions-integracao-do-semantic-release-e-geracao-de-changelog/)
 - [Events e Delegates em C#: Conceitos e Exemplos Práticos](https://blog.asp.dev.br/events-e-delegates-em-c-conceitos-e-exemplos-praticos/)
 
 <details>
-    <summary>Série - <strong>Hands-On Network Programming with C# and .NET Core</strong></summary>
-    - <a href="https://blog.asp.dev.br/resumo-do-livro/">Resumo do Livro Hands-On Network Programming with C# and .NET Core - Parte 1</a> <br/>
-    - <a href="https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-2/">Resumo do Livro Hands-On Network Programming with C# and .NET Core - Parte 2</a> <br/>
-    - <a href="https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-3/">Resumo do Livro Hands-On Network Programming with C# and .NET Core - Parte 3</a> <br/>
-    - <a href="https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-4/">Trabalhando com Stream no C#</a> <br/>
-    - <a href="https://blog.asp.dev.br/entendendo-o-conceito-de-socket-e-porta-em-redes/">Entendendo o conceito de Sockets e Portas em redes</a> <br/>
+<summary>📚 Series — <strong>Hands-On Network Programming with C# and .NET Core</strong></summary>
+<br/>
+
+- [Book summary — Part 1](https://blog.asp.dev.br/resumo-do-livro/)
+- [Book summary — Part 2](https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-2/)
+- [Book summary — Part 3](https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-3/)
+- [Trabalhando com Stream no C#](https://blog.asp.dev.br/resumo-do-livro-hands-on-network-programming-with-c-and-net-core-parte-4/)
+- [Entendendo o conceito de Sockets e Portas em redes](https://blog.asp.dev.br/entendendo-o-conceito-de-socket-e-porta-em-redes/)
+
 </details>
 
-# My Projects 🚧 
-[![PatrimonioDev](https://github.com/user-attachments/assets/9cb20179-2c30-43b9-8954-e61655bbf5b5)](https://github.com/adolfosp/Front-PatrimonioDev)
-[![Easy-link](https://github.com/user-attachments/assets/93a8acfd-6c02-466d-b0b2-44fe0cf39688)](https://chrome.google.com/webstore/detail/easy-link/gjlpeedapddbjehklgpcnaimipcmmlhd)
-![AvaliaFarma](https://github.com/user-attachments/assets/38091add-7cec-4d87-a9e4-01591ec07594)
-[![History-Course](https://github.com/user-attachments/assets/99958a8a-1db3-442a-82eb-c4e529b360f1)](https://github.com/adolfosp/Front-History-Course)
-[![Code Docs](https://github.com/user-attachments/assets/df2fab28-d819-4aba-b3d9-d4624349306a)](https://docs-code.netlify.app/)
-[![Orange-Finance](https://github.com/user-attachments/assets/820127d5-d9a7-46e9-8264-b9647ac59f16)](https://github.com/adolfosp/Back-Front-End-Orange-Finance)
+---
 
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=adolfosp&show_icons=true&hide_border=true&theme=transparent)
+![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=adolfosp&layout=compact&hide_border=true&theme=transparent)
+
+</div>
