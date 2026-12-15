@@ -86,14 +86,17 @@ That's why I constantly study other areas: **Mobile, DevOps, Security, Front-end
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://chromewebstore.google.com/detail/easy-link/gjlpeedapddbjehklgpcnaimipcmmlhd"><img src="assets/easylink.png" width="96" alt="Easy Link"/><br/><b>Easy Link</b></a><br/><sub>Chrome extension · Chrome Web Store</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://play.google.com/store/apps/details?id=com.agendafacil.app&hl=pt_BR"><img src="assets/agendafacil.png" width="96" alt="Agenda Fácil"/><br/><b>Agenda Fácil</b></a><br/><sub>Salon scheduling app · Google Play</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://vstheme.com.br/"><img src="assets/vstheme.png" width="96" alt="Workbench Color Studio"/><br/><b>Workbench Color Studio</b></a><br/><sub>VS Code color theme generator</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/adolfosp/Skill-Schedule"><img src="assets/skillschedule.png" width="96" alt="Skill Schedule"/><br/><b>Skill Schedule</b></a><br/><sub>Study &amp; POC tracker · .NET 10 API</sub>
     </td>
   </tr>
 </table>
@@ -109,7 +112,7 @@ That's why I constantly study other areas: **Mobile, DevOps, Security, Front-end
   </tr>
 </table>
 
-> 🔓 **History-Course** is the only open-source project in this list.
+> 🔓 **Skill Schedule** and **History-Course** are the open-source projects in this list.
 
 ---
 
