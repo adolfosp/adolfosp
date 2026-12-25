@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="capa-linkedin" src="https://github.com/user-attachments/assets/705d32cb-25b4-48ac-9f8a-49deae0f2bc3" />
+<img width="1584" height="396" alt="capa-linkedin-forge" src="https://github.com/user-attachments/assets/70aae046-15aa-4921-8ec1-b2cf6727c27f" />
 
 # Adolfo Poiatti
 ### Senior Software Developer · .NET/C# · MongoDB Associate Developer
